@@ -1,0 +1,8 @@
+
+User-agent: *
+Allow: /
+Allow: /blog/
+Allow: /tags/
+Allow: /archives/
+
+Sitemap: https://astro-zen-blog.yujay.dev/sitemap-index.xml
